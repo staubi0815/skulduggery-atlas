@@ -202,6 +202,7 @@ tr.row { cursor: pointer } tr.row:hover td { background: var(--surface-2) }
       <button class="mb" type="button" data-pan="filt" aria-expanded="false">Filter ▾</button>
       <button class="mb" type="button" data-pan="leg" aria-expanded="false">Legende ▾</button>
       <button class="mb" id="fit" type="button" title="ganze Karte zeigen">⤢ Einpassen</button>
+      <button class="mb" id="reset" type="button" title="zurück zum Anfang: Band 1, Gesamtnetz, Stephanie Edgley, alle Filter zurückgesetzt">↺ Neustart</button>
     </div>
     <div class="panel" id="pan-filt" hidden><button class="x" type="button" data-close aria-label="schließen">×</button><h4>Linien &amp; Filter</h4><div class="toolbar" id="edgetoggles"></div></div>
     <div class="panel" id="pan-leg" hidden><button class="x" type="button" data-close aria-label="schließen">×</button>
@@ -536,6 +537,16 @@ $("#edgetoggles").addEventListener("change", e => {
   if (e.target.id === "small") { setSmall(e.target.checked); return }
   refresh() });
 $("#fit").addEventListener("click", () => { if (star) starLayout(true); else cy.animate({ fit: { eles: cy.elements(":visible"), padding: 30 } }, { duration: 300 }) });
+/* Neustart: alles wie beim ersten Öffnen (Band 1, bis hier gelesen, Gesamtnetz, Stephanie, alle Filter an) */
+function resetAll() {
+  openPanel(null); star = null; starHist = []; frames = false; mode = "bis"; upto = BANDS[0];
+  Object.keys(edgeOn).forEach(k => edgeOn[k] = true); showSmall = false; $("#fSmall").checked = false;
+  $("#fFac").value = ""; $("#fStat").value = ""; $("#q").value = ""; $("#hits").hidden = true; sortKey = "first";
+  sel = P["walkuere-unruh"] ? "walkuere-unruh" : null;
+  if (location.hash && location.hash !== "#netz") location.hash = "netz";
+  refresh(); relayout(); renderStarbar(); fitAll();
+}
+$("#reset").addEventListener("click", resetAll);
 /* Klapp-Panels (Filter, Legende): eins zur Zeit, Klick daneben oder Esc schließt */
 function openPanel(k) { const top = $("#mapbar").offsetHeight + 6 + "px"; document.querySelectorAll(".panel").forEach(p => p.style.top = top);
   document.querySelectorAll(".mapbar [data-pan]").forEach(b => { const on = b.dataset.pan === k && b.getAttribute("aria-expanded") !== "true";
