@@ -799,9 +799,10 @@ fitAll(); addEventListener("load", fitAll); document.fonts?.ready.then(fitAll);
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => cy.resize(), 150) });
 </script>
 <script>
-/* Einführung: 4 Sprechblasen beim allerersten Besuch, später über das ⓘ-Fenster */
+/* Einführung: 5 Sprechblasen beim allerersten Besuch, später über das ⓘ-Fenster */
 const TOUR = [
   { el: ".gate", t: "Wie weit hast du gelesen?", x: "Wähle hier deinen Band. Die Seite zeigt nur, was du bis dahin wissen kannst, sie ist also spoilersicher." },
+  { el: ".search", t: "Personen suchen", x: "Tippe einen Namen ein, auch Geburtsnamen oder Spitznamen wie „Steph“. Gefunden wird nur, wer bis zu deinem Band schon vorkommt." },
   { el: "#cy", t: "Personen anklicken", x: "Ein Klick auf eine Person zeigt ihren Steckbrief mit Namen, Magie und den wichtigsten Ereignissen." },
   { el: ".viewsel", t: "Drei Ansichten", x: "Netz zeigt alle, Gruppen ordnet nach Fraktionen, ★ Stern stellt die ausgewählte Person in die Mitte." },
   { el: "#reset", t: "Verirrt?", x: "↺ Neustart bringt dich zurück zum Anfang: Band 1 mit Stephanie Edgley." }
@@ -833,11 +834,11 @@ function tourPlace() {
   const cx = Math.min(Math.max(r.left + r.width / 2, 20), innerWidth - 20), x = Math.min(Math.max(cx - bw / 2, 12), innerWidth - bw - 12);
   bub.className = "bub " + (below ? "below" : "above"); bub.style.left = x + "px"; bub.style.top = y + "px"; bub.style.setProperty("--ax", Math.min(Math.max(cx - x - 7, 14), bw - 28) + "px");
 }
-function tourEnd() { tourI = -1; document.getElementById("tour")?.remove(); store.set("sp-tour", "1"); scrollTo({ top: 0 }) }
+function tourEnd() { tourI = -1; document.getElementById("tour")?.remove(); store.set("sp-tour-2", "1"); scrollTo({ top: 0 }) }
 addEventListener("resize", tourPlace); addEventListener("scroll", tourPlace, { passive: true });
 addEventListener("keydown", e => { if (tourI < 0) return; if (e.key === "Escape") tourEnd(); else if (e.key === "ArrowRight" && tourI < TOUR.length - 1) tourShow(tourI + 1); else if (e.key === "ArrowLeft" && tourI > 0) tourShow(tourI - 1) });
 document.getElementById("tourAgain").addEventListener("click", () => { document.getElementById("about").close(); scrollTo({ top: 0 }); tourShow(0) });
-if (!store.get("sp-tour") && !window.SP_NOTOUR) setTimeout(() => tourShow(0), 400);
+if (!store.get("sp-tour-2") && !window.SP_NOTOUR) setTimeout(() => tourShow(0), 400);
 </script>
 <script>document.getElementById("aboutbtn").addEventListener("click",()=>document.getElementById("about").showModal())</script>
 
