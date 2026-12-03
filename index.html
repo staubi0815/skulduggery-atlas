@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Inoffizieller Figurenatlas zu Skulduggery Pleasant: Personen und Beziehungen Band für Band, spoilerfrei einstellbar.">
+<meta name="description" content="Inoffizieller Figurenatlas zu Skulduggery Pleasant: Personen und Beziehungen Band für Band, spoilersicher.">
 </head>
 <body>
 <title>Skulduggery Figurenatlas</title>
@@ -168,6 +168,18 @@ tr.row { cursor: pointer } tr.row:hover td { background: var(--surface-2) }
 #about h2 { margin: 0 0 8px; font: 700 var(--fs-m)/1.2 var(--ff-display) }
 #about form { text-align: right; margin: 8px 0 0 }
 #about form button { font: inherit; padding: 6px 14px; cursor: pointer }
+/* Einführung beim ersten Öffnen: Lichtkegel um das Element, Sprechblase daneben */
+#tour { position: fixed; inset: 0; z-index: 50 }
+#tour .spot { position: fixed; border-radius: 10px; box-shadow: 0 0 0 9999px rgba(0,0,0,.55); outline: 3px solid var(--accent); transition: all .25s; pointer-events: none }
+#tour .bub { position: fixed; width: min(320px, calc(100vw - 24px)); background: var(--surface); color: inherit; border-radius: 12px; padding: 14px 16px 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.35); font-size: var(--fs-s); line-height: 1.45; transition: top .25s, left .25s }
+#tour .bub::before { content: ""; position: absolute; left: var(--ax, 30px); width: 14px; height: 14px; background: var(--surface); transform: rotate(45deg) }
+#tour .bub.below::before { top: -7px } #tour .bub.above::before { bottom: -7px }
+#tour .bub b { display: block; font: 700 var(--fs-m)/1.2 var(--ff-display); margin-bottom: 4px }
+#tour .row { display: flex; align-items: center; gap: 8px; margin-top: 10px }
+#tour .row .n { color: var(--muted); font-size: var(--fs-xs); margin-right: auto; white-space: nowrap }
+#tour .row button { font: inherit; padding: 5px 10px; white-space: nowrap; cursor: pointer; border-radius: 6px; border: 1px solid var(--line); background: transparent; color: inherit }
+#tour .row button.go { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
 </style>
 
@@ -178,8 +190,8 @@ tr.row { cursor: pointer } tr.row:hover td { background: var(--surface-2) }
     <p><b>Inoffizielles, nicht-kommerzielles Fanprojekt.</b> Keine Verbindung zu Derek Landy, HarperCollins oder dem Loewe Verlag. Alle Rechte an Skulduggery Pleasant, den Figuren und Namen liegen bei den jeweiligen Rechteinhabern.</p>
     <p>Die Seite enthält keine Buchtexte, nur eigene Kurzbeschreibungen und Angaben dazu, wer mit wem verbunden ist. Namen nach der deutschen Ausgabe.</p>
     <p><b>Mit KI-Hilfe erstellt:</b> Die Figuren und Beziehungen wurden mit KI aus den Büchern zusammengetragen und stichprobenartig mit einer handgezeichneten Karte abgeglichen. Fehler sind trotzdem möglich. Hinweise und Korrekturen bitte dort melden, wo du den Link gefunden hast.</p>
-    <p><b>Spoiler:</b> Mit „Gelesen bis“ zeigt die Seite nur, was bis zu diesem Band bekannt ist.</p>
-    <form method="dialog"><button type="submit">Schließen</button></form>
+    <p><b>Spoilersicher:</b> Mit „Gelesen bis“ zeigt die Seite nur, was bis zu diesem Band bekannt ist.</p>
+    <form method="dialog"><button type="button" id="tourAgain">Einführung ansehen</button> <button type="submit">Schließen</button></form>
   </dialog>
   <div class="gate" role="group" aria-label="Lesestand">
     <span class="lbl">Gelesen bis</span>
@@ -785,6 +797,47 @@ route(); buildGraph(); refresh(); renderStarbar();
 const fitAll = () => { cy.resize(); if (star) starLayout(false); else cy.fit(cy.elements(":visible"), 30) };
 fitAll(); addEventListener("load", fitAll); document.fonts?.ready.then(fitAll);
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => cy.resize(), 150) });
+</script>
+<script>
+/* Einführung: 4 Sprechblasen beim allerersten Besuch, später über das ⓘ-Fenster */
+const TOUR = [
+  { el: ".gate", t: "Wie weit hast du gelesen?", x: "Wähle hier deinen Band. Die Seite zeigt nur, was du bis dahin wissen kannst, sie ist also spoilersicher." },
+  { el: "#cy", t: "Personen anklicken", x: "Ein Klick auf eine Person zeigt ihren Steckbrief mit Namen, Magie und den wichtigsten Ereignissen." },
+  { el: ".viewsel", t: "Drei Ansichten", x: "Netz zeigt alle, Gruppen ordnet nach Fraktionen, ★ Stern stellt die ausgewählte Person in die Mitte." },
+  { el: "#reset", t: "Verirrt?", x: "↺ Neustart bringt dich zurück zum Anfang: Band 1 mit Stephanie Edgley." }
+];
+let tourI = -1;
+function tourShow(i) {
+  tourI = i; const st = TOUR[i], el = document.querySelector(st.el); if (!el) return tourEnd();
+  let box = document.getElementById("tour");
+  if (!box) { box = document.createElement("div"); box.id = "tour"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
+    box.innerHTML = '<div class="spot"></div><div class="bub" aria-live="polite"></div>'; document.body.appendChild(box);
+    box.addEventListener("click", e => { const a = e.target.dataset.t; if (a === "next") tourShow(tourI + 1); else if (a === "back") tourShow(tourI - 1); else if (a === "end" || a === "done") tourEnd() }) }
+  const last = i === TOUR.length - 1;
+  box.querySelector(".bub").innerHTML = `<b>${st.t}</b>${st.x}<div class="row"><span class="n">${i + 1} von ${TOUR.length}</span>`
+    + (last ? "" : '<button type="button" data-t="end">Überspringen</button>')
+    + (i ? '<button type="button" data-t="back">Zurück</button>' : "")
+    + `<button type="button" class="go" data-t="${last ? "done" : "next"}">${last ? "Los geht’s" : "Weiter"}</button></div>`;
+  el.scrollIntoView({ block: "center", behavior: "instant" });
+  tourPlace(); box.querySelector(".go").focus({ preventScroll: true });
+}
+function tourPlace() {
+  const box = document.getElementById("tour"); if (!box || tourI < 0) return;
+  const el = document.querySelector(TOUR[tourI].el), r = el.getBoundingClientRect(), pad = 6, spot = box.querySelector(".spot"), bub = box.querySelector(".bub");
+  const top = Math.max(r.top, 4), bot = Math.min(r.bottom, innerHeight - 4);
+  Object.assign(spot.style, { left: r.left - pad + "px", top: top - pad + "px", width: r.width + 2 * pad + "px", height: bot - top + 2 * pad + "px" });
+  const bw = bub.offsetWidth, bh = bub.offsetHeight;
+  let below = bot + pad + 14 + bh <= innerHeight || top - pad - 14 - bh < 0;
+  let y = below ? bot + pad + 14 : top - pad - 14 - bh;
+  if (y + bh > innerHeight - 8) y = Math.max(8, innerHeight - bh - 8);   /* sehr großes Element (Karte am Handy): Blase innen unten */
+  const cx = Math.min(Math.max(r.left + r.width / 2, 20), innerWidth - 20), x = Math.min(Math.max(cx - bw / 2, 12), innerWidth - bw - 12);
+  bub.className = "bub " + (below ? "below" : "above"); bub.style.left = x + "px"; bub.style.top = y + "px"; bub.style.setProperty("--ax", Math.min(Math.max(cx - x - 7, 14), bw - 28) + "px");
+}
+function tourEnd() { tourI = -1; document.getElementById("tour")?.remove(); store.set("sp-tour", "1"); scrollTo({ top: 0 }) }
+addEventListener("resize", tourPlace); addEventListener("scroll", tourPlace, { passive: true });
+addEventListener("keydown", e => { if (tourI < 0) return; if (e.key === "Escape") tourEnd(); else if (e.key === "ArrowRight" && tourI < TOUR.length - 1) tourShow(tourI + 1); else if (e.key === "ArrowLeft" && tourI > 0) tourShow(tourI - 1) });
+document.getElementById("tourAgain").addEventListener("click", () => { document.getElementById("about").close(); scrollTo({ top: 0 }); tourShow(0) });
+if (!store.get("sp-tour") && !window.SP_NOTOUR) setTimeout(() => tourShow(0), 400);
 </script>
 <script>document.getElementById("aboutbtn").addEventListener("click",()=>document.getElementById("about").showModal())</script>
 
