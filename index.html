@@ -214,7 +214,7 @@ tr.row { cursor: pointer } tr.row:hover td { background: var(--surface-2) }
       <button class="mb" type="button" data-pan="filt" aria-expanded="false">Filter ▾</button>
       <button class="mb" type="button" data-pan="leg" aria-expanded="false">Legende ▾</button>
       <button class="mb" id="fit" type="button" title="ganze Karte zeigen">⤢ Einpassen</button>
-      <button class="mb" id="reset" type="button" title="zurück zum Anfang: Band 1, Gesamtnetz, Stephanie Edgley, alle Filter zurückgesetzt">↺ Neustart</button>
+      <button class="mb" id="reset" type="button" title="zurück zum Anfang: Band 1, Gesamtnetz, Stephanie Edgley, alle Filter zurückgesetzt">↺ Zurücksetzen</button>
     </div>
     <div class="panel" id="pan-filt" hidden><button class="x" type="button" data-close aria-label="schließen">×</button><h4>Linien &amp; Filter</h4><div class="toolbar" id="edgetoggles"></div></div>
     <div class="panel" id="pan-leg" hidden><button class="x" type="button" data-close aria-label="schließen">×</button>
@@ -549,7 +549,7 @@ $("#edgetoggles").addEventListener("change", e => {
   if (e.target.id === "small") { setSmall(e.target.checked); return }
   refresh() });
 $("#fit").addEventListener("click", () => { if (star) starLayout(true); else cy.animate({ fit: { eles: cy.elements(":visible"), padding: 30 } }, { duration: 300 }) });
-/* Neustart: alles wie beim ersten Öffnen (Band 1, bis hier gelesen, Gesamtnetz, Stephanie, alle Filter an) */
+/* Zurücksetzen: alles wie beim ersten Öffnen (Band 1, bis hier gelesen, Gesamtnetz, Stephanie, alle Filter an) */
 function resetAll() {
   openPanel(null); star = null; starHist = []; frames = false; mode = "bis"; upto = BANDS[0];
   Object.keys(edgeOn).forEach(k => edgeOn[k] = true); showSmall = false; $("#fSmall").checked = false;
@@ -805,7 +805,7 @@ const TOUR = [
   { el: ".search", t: "Personen suchen", x: "Tippe einen Namen ein, auch Geburtsnamen oder Spitznamen wie „Steph“. Gefunden wird nur, wer bis zu deinem Band schon vorkommt." },
   { el: "#cy", t: "Personen anklicken", x: "Ein Klick auf eine Person zeigt ihren Steckbrief mit Namen, Magie und den wichtigsten Ereignissen." },
   { el: ".viewsel", t: "Drei Ansichten", x: "Netz zeigt alle, Gruppen ordnet nach Fraktionen, ★ Stern stellt die ausgewählte Person in die Mitte." },
-  { el: "#reset", t: "Verirrt?", x: "↺ Neustart bringt dich zurück zum Anfang: Band 1 mit Stephanie Edgley." }
+  { el: "#reset", t: "Verirrt?", x: "↺ Zurücksetzen bringt dich zurück zum Anfang: Band 1 mit Stephanie Edgley." }
 ];
 let tourI = -1;
 function tourShow(i) {
