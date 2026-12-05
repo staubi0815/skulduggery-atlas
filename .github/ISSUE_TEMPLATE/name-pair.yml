@@ -1,0 +1,21 @@
+name: Name pair (German → English)
+description: Tell us the English name of a character or faction
+title: "Name: "
+labels: ["english names"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping! You can add one pair or a whole list. German names are in names.csv (sorted by book)."
+  - type: textarea
+    id: pairs
+    attributes:
+      label: Name pairs
+      description: "One per line, e.g. Grässlich Schneider = Ghastly Bespoke"
+      placeholder: "Grässlich Schneider = Ghastly Bespoke"
+    validations:
+      required: true
+  - type: input
+    id: book
+    attributes:
+      label: Book (optional)
+      description: In which book does the name first appear?

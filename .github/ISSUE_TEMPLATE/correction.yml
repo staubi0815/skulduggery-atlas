@@ -1,0 +1,21 @@
+name: Correction
+description: Something in the atlas is wrong or missing
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Character or faction
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is right?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Book and chapter (if you know)

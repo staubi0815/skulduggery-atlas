@@ -1,0 +1,963 @@
+first_book,type,role,german,other_german_names,english,id
+1,character,main,China Sorrows,,,china-sorrows
+1,character,main,Grässlich Schneider,Mr Schneider; Grässlich,,graesslich-schneider
+1,character,main,Mr Bliss,Bliss,,bliss
+1,character,main,Nefarian Serpine,Serpine; Mr Howard L. Craft (Deckname als Mieter),,nefarian-serpine
+1,character,main,Skulduggery Pleasant,"Skul; der Detektiv; Mr Pleasant; Sammy, das Skelett (Notlüge)",,skulduggery-pleasant
+1,character,main,Stephanie Edgley,Walküre Unruh; Stephanie; Steph; Fräulein Unruh; Miss Unruh,,walkuere-unruh
+1,character,main,Tanith Low,Miss Low; Tanith,,tanith-low
+1,character,supporting,Administrator,,,administrator
+1,character,supporting,Desmond Edgley,Dad; Desmond,,desmond-edgley
+1,character,supporting,Eachan Meritorius,Großmagier; Großmeister; Meritorius,,eachan-meritorius
+1,character,supporting,Einbrecher,,,einbrecher
+1,character,supporting,Melissa Edgley,Mum; Mrs Edgley,,melissa-edgley
+1,character,supporting,Morwenna Crow,Marwenna Crow (einmalige Schreibweise); Crow,,morwenna-crow
+1,character,supporting,Sagacious Tome,Tome,,sagacious-tome
+1,character,supporting,Spiegelbild,,,spiegelbild
+1,character,supporting,Weißer Sensenträger,,,weisser-sensentraeger
+1,character,minor,amerikanischer Junge,,,amerikanischer-junge
+1,character,minor,Beryl Edgley,Mrs Edgley; Beryl,,beryl-edgley
+1,character,minor,Carol Edgley,Carol,,carol-edgley
+1,character,minor,Crystal Edgley,Crystal,,crystal-edgley
+1,character,minor,Fergus Edgley,Fergus,,fergus-edgley
+1,character,minor,gefallener Sensenträger,,,sensentraeger-ablenkung
+1,character,minor,Gladys,,,gladys
+1,character,minor,Jasper,,,jasper
+1,character,minor,Mann mit der Fliege,,,chinas-assistent
+1,character,minor,Mr Fedgewick,Fedgewick,,fedgewick
+1,character,minor,Oisin,,,oisin
+1,character,minor,Troll,,,troll
+1,character,mentioned,Alexander Slake,,,alexander-slake
+1,character,mentioned,Clement Gale,,,clement-gale
+1,character,mentioned,der Letzte der Urväter,,,letzter-der-urvaeter
+1,character,mentioned,Desmonds Vater,,,desmonds-vater
+1,character,mentioned,Gordon Edgley,Onkel Gordon,,gordon-edgley
+1,character,mentioned,Großmutter Edgley,,,grossmutter-edgley
+1,character,mentioned,Grässlichs Mutter,,,graesslichs-mutter
+1,character,mentioned,Grässlichs Vater,,,graesslichs-vater
+1,character,mentioned,Mevolent,,,mevolent
+1,character,mentioned,Seamus T. Steepe,,,seamus-t-steepe
+1,character,mentioned,Skulduggerys Frau,,,skulduggerys-frau
+1,character,mentioned,Skulduggerys früherer Partner,,,skulduggerys-frueherer-partner
+1,character,mentioned,Skulduggerys Kind,,,skulduggerys-kind
+1,character,mentioned,Taniths Bruder,,,taniths-bruder
+1,character,mentioned,Taniths Mutter,,,taniths-mutter
+1,character,mentioned,Urgroßvater Edgley,,,urgrossvater-edgley
+1,faction,Volk/Wesenart,die Hohlen,,,hohle
+1,faction,Familie,Familie Edgley,,,familie-edgley
+1,faction,Familie,Familie von China und Bliss,,,chinas-familie
+1,faction,Volk/Wesenart,Gesichtslose,,,gesichtslose
+1,faction,Volk/Wesenart,Kreaturen der Höhlen unter Gordons Anwesen,,,hoehlenkreaturen
+1,faction,Organisation,Mevolents Armee,,,mevolents-anhaenger
+1,faction,Regierung,Sanktuarium (irisches) / Ältestenrat,,,sanktuarium
+1,faction,Organisation,Sensenträger,,,sensentraeger
+1,faction,Volk/Wesenart,Urväter,,,urvaeter
+1,faction,Volk/Wesenart,Vampire,,,vampire
+2,character,main,Baron Vengeous,der Baron; Vengeous,,baron-vengeous
+2,character,main,Billy-Ray Sanguin,Sanguin; Mr Sanguin; der Texaner; B.-R.S.,,billy-ray-sanguin
+2,character,main,Dusk,,,dusk
+2,character,main,Groteskerium,der Archetyp; das Ding,,groteskerium
+2,character,supporting,die Qual,Spinnenqual,,die-qual
+2,character,supporting,Echo-Gordon,Gordon; Onkel Gordon,,echo-gordon
+2,character,supporting,Kenspeckel Grouse,Professor Grouse; Professor; Grouse,,kenspeckel-grouse
+2,character,supporting,Springer-Jack,Jack,,springer-jack
+2,character,supporting,Thurid Guild,Großmagier; Guild,,thurid-guild
+2,character,supporting,Vaurien Scapegrace,Scapegrace; Vaurien,,vaurien-scapegrace
+2,character,minor,Argus,,,argus
+2,character,minor,Blitzer-Dave,,,blitzer-dave
+2,character,minor,Brobding,,,brobding
+2,character,minor,Civet,,,civet
+2,character,minor,Cousin des Vaters (namenlos),,,cousin-des-vaters
+2,character,minor,Finbar Wrong,Finbar,,finbar-wrong
+2,character,minor,Frau im Nadelstreifenkostüm,,,frau-im-nadelstreifenkostuem
+2,character,minor,Hieronymus Maustot,Maustot,,hieronymus-maustot
+2,character,minor,Koordinator des Londoner Ältestenrats (namenlos),,,koordinator-london
+2,character,minor,"Mann, der nicht da war",,,mann-der-nicht-da-war
+2,character,minor,Quatsch-Pete,Pete,,quatsch-pete
+2,character,minor,Sanguins Auftraggeber (namenlos),,,sanguins-auftraggeber
+2,character,minor,Sanktuariumsverwalter,,,administratorin
+2,character,minor,Sev,,,sev
+2,character,minor,Stentor,,,stentor
+2,character,minor,Wurmling eins,,,wurmling-eins
+2,character,minor,Wurmling zwei,,,wurmling-zwei
+2,character,minor,Zauberer an den Docks (namenlos),,,zauberer-an-den-docks
+2,character,minor,Zephyr,,,zephyr
+2,character,mentioned,Lord Vile,Vile,,lord-vile
+2,character,mentioned,Schwester von Hieronymus Maustot (namenlos),,,schwester-von-maustot
+2,character,mentioned,Sharon,,,sharon
+2,faction,Gruppe,Diablerie,,,diablerie
+2,faction,Regierung,Englisches Sanktuarium,,,englisches-sanktuarium
+2,faction,Gruppe,Grufti-Punks,,,grufti-punks
+2,faction,Gruppe,Infizierte (Dusks Wurmlinge),,,infizierte
+2,faction,Organisation,Institut für wissenschaftliche Magie (Hibernia-Kino),,,institut-wissenschaftliche-magie
+2,faction,Volk/Wesenart,Riesenspinnen im Roarhaven-Bau,,,riesenspinnen-roarhaven
+2,faction,Regierung,Roarhaven,,,roarhaven
+3,character,main,Fletcher Renn,Geisterjunge; Renn,,fletcher-renn
+3,character,main,Jaron Gallow,Baron Gallow; Gallow,,jaron-gallow
+3,character,main,Paddy Hanratty,Batu; Patrick Hanratty; Mr Hanratty,,paddy-hanratty
+3,character,main,Remus Crux,Inspektor Crux; Chefinspektor; Detektiv Crux,,remus-crux
+3,character,supporting,Aborren,,,aborren
+3,character,supporting,Emmett Peregrine,Peregrine,,emmett-peregrine
+3,character,supporting,Meerhexe,Seehexe,,meerhexe
+3,character,supporting,Mörder-Rose,Rose,,moerder-rose
+3,character,supporting,Schreck Krav,Krav,,schreck-krav
+3,character,supporting,Solomon Kranz,Mr Kranz; Kranz,,solomon-kranz
+3,character,supporting,Trope Kessel,,,trope-kessel
+3,character,minor,Alan Brennan,Alan; Mr Brennan,,alan-brennan
+3,character,minor,Clarabelle,,,clarabelle
+3,character,minor,Frau in Grau,,,frau-in-grau
+3,character,minor,Frightening Jones,,,schreck-jones
+3,character,minor,Gesichtsloser in Batus Hülle,,,gesichtsloser-in-batus-huelle
+3,character,minor,Gesichtsloser in Kravs Hülle,,,gesichtsloser-in-kravs-huelle
+3,character,minor,Gesichtsloser in Mörder-Roses Hülle,,,gesichtsloser-in-roses-huelle
+3,character,minor,Mann mit goldenen Augen,,,mann-mit-goldenen-augen
+3,character,minor,Phil-Lynott-Wachsfigur,,,phil-lynott-wachsfigur
+3,character,minor,Savian Eck,Eck,,savian-eck
+3,character,minor,Staven Weeper,Weeper,,staven-weeper
+3,character,minor,Totenbeschwörer mit Steinschlosspistole,,,totenbeschwoerer-mit-steinschlosspistole
+3,character,minor,Totenbeschwörerin mit Umhang,,,totenbeschwoererin-mit-umhang
+3,character,mentioned,Cameron Light,,,cameron-light
+3,character,mentioned,Fletchers Mutter,,,fletchers-mutter
+3,character,mentioned,Gary Price,Gary,,gary-price
+3,character,mentioned,Paddy Hanrattys Bruder,,,paddys-bruder
+3,character,mentioned,Pat Hanratty,,,pat-hanratty
+3,character,mentioned,Rat Strom,,,quintin-strom
+3,faction,Gruppe,Teleporter,,,teleporter
+3,faction,Organisation,Totenbeschwörer (Nekromantentempel),,,totenbeschwoerer
+3,faction,Gruppe,Verschwörung gegen Guild,,,verschwoerung-gegen-guild
+4,character,main,Clement Skarabäus,Skarab; Paps; Meister,,clement-skarabaeus
+4,character,supporting,Anton Shudder,Anton,,anton-shudder
+4,character,supporting,Caelan,,,caelan
+4,character,supporting,Davina Marr,Detektivin Marr; Mrs Marr,,davina-marr
+4,character,minor,Cassandra Pharos,Cassie,,cassandra-pharos
+4,character,minor,Craven,,,vandameer-craven
+4,character,minor,Guilds Frau,,,guilds-frau
+4,character,minor,Guilds Tochter,,,guilds-tochter
+4,character,minor,Miss Nuncio,,,miss-nuncio
+4,character,minor,Moloch,,,moloch
+4,character,minor,Mr Jib,,,mr-jib
+4,character,minor,Myron Stray,Laudigan,,myron-stray
+4,character,minor,Pennant,Detektiv Pennant,,pennant
+4,character,minor,Prave,,,jajo-prave
+4,character,minor,Quiver,,,quiver
+4,character,minor,Restant (in Kenspeckel),,,der-restant
+4,character,minor,Shudders Quintessenz,schlechte Seite,,shudders-quintessenz
+4,character,minor,Tenebrae,Hohepriester; Eure Eminenz,,auron-tenebrae
+4,character,minor,Thames Chabon,Chabon,,thames-chabon
+4,character,minor,Thrasher,Gerald; Schläger,,thrasher
+4,character,minor,ältere Walküre (Vision),,,zukuenftige-walkuere
+4,character,mentioned,Darquise,,,darquise
+4,character,mentioned,Esryn Vanguard,Vanguard,,esryn-vanguard
+4,character,mentioned,Finbars Sohn,der Kleine,,finbars-sohn
+4,character,mentioned,Larks,,,larks
+4,character,mentioned,Umbra,,,umbra
+4,character,mentioned,ungeborenes Kind der Edgleys,,,baby-edgley
+4,faction,Gruppe,Club der Rächer,,,club-der-raecher
+4,faction,Organisation,Hotel Mitternacht,,,hotel-mitternacht
+4,faction,Kult/Religion,Kirche der Gesichtslosen-Anhänger,,,kirche-der-gesichtslosen
+4,faction,Volk/Wesenart,Reiter der Gesichtslosen-Welt,,,reiter
+4,faction,Volk/Wesenart,Restanten,,,restanten
+4,faction,Volk/Wesenart,Sensitive,,,sensitive
+4,faction,Organisation,Sonderkommission,,,sonderkommission
+4,faction,Gruppe,Zombie-Horde,,,zombie-horde
+5,character,main,Erskin Ravel,Ravel; Großmagier,,erskin-ravel
+5,character,main,Tesseract,der Russe; der Knochenbrecher,,tesseract
+5,character,supporting,Burgundy Dalrympel,Dalrympel,,burgundy-dalrympel
+5,character,supporting,Corrival Deuce,Großmagier; Corrival,,corrival-deuce
+5,character,supporting,der Dullahan,,,dullahan
+5,character,supporting,die Todesfee,Banshee,,todesfee
+5,character,supporting,Geoffrey Scrutinus,Scrutinus; Geoffrey,,geoffrey-scrutinus
+5,character,supporting,Madam Misty,Madame Misty,,madam-misty
+5,character,supporting,Melancholia,,,melancholia
+5,character,supporting,Nye,Doktor Nye; der Zwitter,,nye
+5,character,supporting,Philomena Random,Phil,,philomena-random
+5,character,supporting,Portia,,,portia
+5,character,supporting,Syc,,,syc
+5,character,minor,alte Frau aus Duleek,,,alte-frau-duleek
+5,character,minor,Amity,,,amity
+5,character,minor,Amitys Frau,,,amitys-frau
+5,character,minor,Aoife,,,aoife
+5,character,minor,Ashley Hubbard,,,ashley-hubbard
+5,character,minor,Buchdieb,,,buchdieb
+5,character,minor,Ceryen,,,ceryen
+5,character,minor,Dan,,,dan
+5,character,minor,Eamon Campbell,,,eamon-campbell
+5,character,minor,Flaring,,,flaring
+5,character,minor,Frau an der Tankstelle,Mummy,,frau-tankstelle
+5,character,minor,Ged,,,ged
+5,character,minor,Graft,,,graft
+5,character,minor,Hidalgo,,,hidalgo
+5,character,minor,Jago Balance,,,jago-balance
+5,character,minor,James Hubbard,,,james-hubbard
+5,character,minor,Junge an der Tankstelle,,,junge-tankstelle
+5,character,minor,Margaret,,,margaret
+5,character,minor,Muriel Hubbard,,,muriel-hubbard
+5,character,minor,Owen,,,owen
+5,character,minor,Owens Freundin,die Blonde,,blondes-maedchen
+5,character,minor,Pater Declan Reynolds,Pater Reynolds,,declan-reynolds
+5,character,minor,Ranajay,,,ranajay
+5,character,minor,Shakra,,,shakra
+5,character,minor,Tarr,,,tarr
+5,character,minor,Wachmann,Polizist (Carol),,wachmann
+5,character,minor,Walküres Großmutter (mütterlicherseits),Oma,,grossmutter-clontarf
+5,character,mentioned,der Unbenannte,,,der-unbenannte
+5,character,mentioned,Dexter Vex,Vex,,dexter-vex
+5,character,mentioned,Eliza Scorn,,,eliza-scorn
+5,character,mentioned,Ephraim Tungsten,,,ephraim-tungsten
+5,character,mentioned,Imogen,,,imogen
+5,character,mentioned,Oliver Plunkett,,,oliver-plunkett
+5,character,mentioned,Saracen Rue,,,saracen-rue
+5,faction,Regierung,Amerikanisches Sanktuarium,,,amerikanisches-sanktuarium
+5,faction,Gruppe,Die Toten Männer,,,tote-maenner
+5,faction,Gruppe,Die Vier Elemente,,,vier-elemente
+5,faction,Volk/Wesenart,Kinder der Spinne,,,kinder-der-spinne
+5,faction,Gruppe,Verschwörer von Roarhaven,,,roarhaven-verschwoerer
+5,faction,Gruppe,Zombies,,,zombies
+6,character,supporting,Bison Drachenfang,Drachenfang; Bison,,bison-drachenfang
+6,character,supporting,Kenny Dünne,Mr. Dünne,,kenny-duenne
+6,character,minor,Adrienna Shade,Shade,,adrienna-shade
+6,character,minor,Alison,Alison Edgley,,alison-edgley
+6,character,minor,Arthur Dagan,,,arthur-dagan
+6,character,minor,Bertrand Solus,Kleriker Solus; Lagerverwalter,,bertrand-solus
+6,character,minor,Cassian,,,cassian
+6,character,minor,Caste,,,caste
+6,character,minor,Hansard Kray,,,hansard-kray
+6,character,minor,Harris,Kriminalinspektor Harris,,harris
+6,character,minor,Hexenmeister (namenlos),,,hexenmeister
+6,character,minor,Ian Moore,Moore,,ian-moore
+6,character,minor,Kallista Pendragon,Kallista,,kallista-pendragon
+6,character,minor,Keith,,,keith
+6,character,minor,Larry,,,larry
+6,character,minor,Nathaniel Quiver,Kleriker Quiver,,nathaniel-quiver
+6,character,minor,Oblate,Oblivion (Walküres Verwechslung),,oblate
+6,character,minor,Paul Lynch,Lynch; Paul,,paul-lynch
+6,character,minor,Rosella Ember,Rosella,,rosella-ember
+6,character,minor,Sean,,,sean
+6,character,minor,Tippstaff,Administrator; Büttel,,tippstaff
+6,character,mentioned,Benzei Travestine,,,benzei-travestine
+6,character,mentioned,Bernadette Maguire,Mrs Maguire,,bernadette-maguire
+6,character,mentioned,Cravens Tochter,,,cravens-tochter
+6,character,mentioned,Geraint Mizzle,,,geraint-mizzle
+6,character,mentioned,Hidalgo Bolt,,,hidalgo-bolt
+6,character,mentioned,Hopeless,,,hopeless
+6,character,mentioned,Jeremy,,,jeremy
+6,character,mentioned,Larrikin,,,larrikin
+6,character,mentioned,Melancholias Spiegelbild,,,melancholias-spiegelbild
+6,character,mentioned,Reggie,,,reggie
+6,character,mentioned,Skulduggerys älterer Bruder,,,skulduggerys-bruder
+6,character,mentioned,Vampir in Dusks Begleitung,,,vampir-bei-dusk
+6,faction,Gruppe,Flimmer-Girls,,,flimmer-girls
+6,faction,Volk/Wesenart,Hexenmeister,,,hexenmeister
+6,faction,Gruppe,Ripper,,,ripper
+7,character,main,Argeddion,"Walden D'Essai; Waiden D'Essai; Großmagier Argeddion (Grässlich, spöttisch)",,argeddion
+7,character,main,Doran Purcell,Doran Kickass (gewählter Name); Doran,,doran-purcell
+7,character,main,Kitana Kellaway,Kitana Killherway (gewählter Name); Kitana; Blondie,,kitana-kellaway
+7,character,main,Sean Mackin,King Sean (gewählter Name); Sean,,sean-mackin
+7,character,supporting,Alexander Remit,Remit,,alexander-remit
+7,character,supporting,Anton Shudder (Paralleldimension),Shudder,,anton-shudder-parallel
+7,character,supporting,Baron Vengeous (Paralleldimension),Vengeous; der Baron,,baron-vengeous-parallel
+7,character,supporting,Bernard Sult,Sult,,bernard-sult
+7,character,supporting,China Sorrows (Paralleldimension),Miss Sorrows,,china-sorrows-parallel
+7,character,supporting,Christoph Nocturnal,Chris,,christoph-nocturnal
+7,character,supporting,Dexter Vex (Paralleldimension),Vex,,dexter-vex-parallel
+7,character,supporting,Eachan Meritorius (Paralleldimension),Großmagier; Meritorius,,eachan-meritorius-parallel
+7,character,supporting,Eliza Scorn (Paralleldimension),Scorn,,eliza-scorn-parallel
+7,character,supporting,Elsie O'Brien,Elise O'Brien; Elsie,,elsie-obrien
+7,character,supporting,Greta Dappel,,,greta-dappel
+7,character,supporting,Grässlich Schneider (Paralleldimension),Grässlich,,graesslich-schneider-parallel
+7,character,supporting,Kalvin Accord,Kalvin,,kalvin-accord
+7,character,supporting,Lenka Bazaar,Lenka,,lenka-bazaar
+7,character,supporting,Lord Vile (Paralleldimension),,,lord-vile-parallel
+7,character,supporting,Mevolent (Paralleldimension),Mevolent; der Meister,,mevolent-parallel
+7,character,supporting,Nefarian Serpine (Paralleldimension),Serpine; der Verräter,,nefarian-serpine-parallel
+7,character,supporting,Silas Nadir,Silas,,silas-nadir
+7,character,supporting,Tyren Lament,Tyren,,tyren-lament
+7,character,supporting,Vernon Plight,,,vernon-plight
+7,character,supporting,Walden D'Essai (Paralleldimension),Waiden D'Essai; Onkel Waiden,,walden-d-essai-parallel
+7,character,minor,Alan,,,alan
+7,character,minor,Brennock,,,brennock
+7,character,minor,Carols Spiegelbild,,,carols-spiegelbild
+7,character,minor,Deacon Maybu,Deacon,,deacon-maybury
+7,character,minor,Delafonte Mien,Mr Mien,,delafonte-mien
+7,character,minor,Der Denker,,,der-denker
+7,character,minor,Ed Stynes,Ed,,ed-stynes
+7,character,minor,Frau mit gefangenem Sohn,,,verraeterin-mit-sohn
+7,character,minor,Grim,Mr Grim,,grim
+7,character,minor,Harmony,,,harmony
+7,character,minor,Healy,Mr Healy,,healy
+7,character,minor,Hutchinson,,,hutchinson
+7,character,minor,Jerry Houlihan,,,jerry-houlihan
+7,character,minor,Mann aus der Pageant Street,,,helfer-pageant-street
+7,character,minor,Myra,,,myra
+7,character,minor,Nye (Paralleldimension),,,doktor-nye-parallel
+7,character,minor,Paloma,,,paloma
+7,character,minor,Patrick Xebec,Xebec,,patrick-xebec
+7,character,minor,Reverie Synecdoche,Dr. Synecdoche,,reverie-synecdoche
+7,character,minor,Tevhan,,,tevhan
+7,character,minor,Tommy Boyle,,,tommy-boyle
+7,character,minor,Tommy Purcell,Thomas Purcell,,tommy-purcell
+7,character,minor,Xebecs Frau,,,xebecs-frau
+7,character,mentioned,Aaron Boyle,,,aaron-boyle
+7,character,mentioned,Argeddions Mutter,,,argeddions-mutter
+7,character,mentioned,Dedrich Wahrheit,Großmagier Wahrheit,,dedrich-wahrheit
+7,character,mentioned,Johann Stark,,,johann-stark
+7,character,mentioned,Michael Delenay,,,michael-delenay
+7,character,mentioned,Mr Bliss (Paralleldimension),,,bliss-parallel
+7,character,mentioned,Renato Bisahalini,Großmagier Bisahalini,,renato-bisahalani
+7,character,mentioned,Rote,,,dr-rote
+7,character,mentioned,Walküres Großmutter,Oma,,walkueres-grossmutter
+7,faction,Kult/Religion,Amerikanische Kirche der Gesichtslosen,,,kirche-der-gesichtslosen-amerika
+7,faction,Gruppe,Argeddions Testpersonen,,,argeddions-testpersonen
+7,faction,Organisation,Dagan Logistics,,,dagan-logistics
+7,faction,Regierung,Deutsches Sanktuarium,,,deutsches-sanktuarium
+7,faction,Gruppe,Kitanas Clique,,,kitanas-clique
+7,faction,Gruppe,Laments Zauberer,,,laments-gruppe
+7,faction,Regierung,Mevolents Reich,,,mevolents-reich
+7,faction,Organisation,Oberster Rat,,,oberster-rat
+7,faction,Gruppe,Verschwörung von Roarhaven,,,roarhaven-verschwoerung
+7,faction,Gruppe,Widerstand,,,widerstand
+7.5,character,supporting,Aurora Jane,Aurora; Mrs Jane,,aurora-jane
+7.5,character,supporting,Avaunt,,,avaunt
+7.5,character,supporting,Cothurnus Ode,Großmagier Ode; Ode,,cothurnus-ode
+7.5,character,supporting,Crab,,,crab
+7.5,character,supporting,die schwarze Annis,Annis,,schwarze-annis
+7.5,character,supporting,Donegan Bane,Bane; Donegan,,donegan-bane
+7.5,character,supporting,Gracious O'Callahan,Gracious; Captain O'Callahan; Mr O'Callahan,,gracious-o-callahan
+7.5,character,supporting,Jackie Earl,Earl; Mr Earl,,jackie-earl
+7.5,character,supporting,Kaiven,,,kaiven
+7.5,character,supporting,Moribund,dunkelhaariger Mann (Party bei Stark); Schutzengel,,moribund
+7.5,character,supporting,Palaver Graves,Graves; Ältester Graves,,palaver-graves
+7.5,character,supporting,Quoneel,Meister Quoneel; Meister,,quoneel
+7.5,character,supporting,Sabine,,,sabine
+7.5,character,supporting,Wilhelm Schreier,Wilhelm; Mr Schreier,,wilhelm-schreier
+7.5,character,minor,Audoen,,,audoen
+7.5,character,minor,Badstreet,,,badstreet
+7.5,character,minor,Braddock,Doc,,braddock
+7.5,character,minor,Clagge,,,clagge
+7.5,character,minor,Glatzköpfiger Mann in der Oper,,,glatzkopf-oper
+7.5,character,minor,Illori Reticent,,,illori-reticent
+7.5,character,minor,Isara,,,isara
+7.5,character,minor,Jethro,,,jethro
+7.5,character,minor,Merriwyn Hyphenate-Bash,Merriwyn; die Administratorin,,merriwyn-hyphenate-bash
+7.5,character,minor,Paulie,,,paulie
+7.5,character,minor,Ripper (Starks Leibwächter),,,starks-ripper
+7.5,character,minor,Tanith Woodall,,,tanith-woodall
+7.5,character,minor,Taniths Vater,,,taniths-vater
+7.5,character,minor,Vampir (Earls),,,earls-vampir
+7.5,character,mentioned,der Junge (Vampir),,,junger-vampir
+7.5,character,mentioned,Hrishi,,,hrishi
+7.5,character,mentioned,Jerry Ordain,Jerry,,jerry-ordain
+7.5,character,mentioned,Salumar,,,salumar
+7.5,character,mentioned,Scrannal,Scrannal der Idiot,,scrannal
+7.5,character,mentioned,Vindick Leder,,,vindick-leder
+7.5,character,mentioned,Wilhelms Onkel,,,wilhelms-onkel
+7.5,faction,Regierung,Afrikanisches Sanktuarium,,,afrikanisches-sanktuarium
+7.5,faction,Gruppe,Chabons Leute,,,chabons-leute
+7.5,faction,Gruppe,Jackie Earls Bande,,,earls-bande
+7.5,faction,Organisation,Messer in der Dunkelheit,,,messer-in-der-dunkelheit
+7.5,faction,Gruppe,Taniths Mannschaft (die ruchlosen Sieben),,,taniths-mannschaft
+7.5,faction,Gruppe,Vex' Mannschaft,,,vex-mannschaft
+7.5,faction,Gruppe,Wut-Zombies,,,wut-zombies
+8,character,supporting,Ajuoga,,,ajuoga
+8,character,supporting,Ashione,,,ashione
+8,character,supporting,Charivari,,,charivari
+8,character,supporting,das Entsetzen,,,das-entsetzen
+8,character,supporting,Der Ingenieur,,,ingenieur
+8,character,supporting,die Geißel,,,die-geissel
+8,character,supporting,General Mantis,Mantis,,general-mantis
+8,character,supporting,Regis,Hauptmann Regis,,regis
+8,character,supporting,Schwarzer Sensenträger,,,schwarzer-sensentraeger
+8,character,minor,Adrasdos,,,adrasdos
+8,character,minor,afrikanischer Sensitiver,,,afrikanischer-sensitiver
+8,character,minor,Amalia,,,amalia
+8,character,minor,Bagatelle,,,bagatelle
+8,character,minor,Bedrohlich,,,bedrohlich
+8,character,minor,Caius Caviler,,,caius-caviler
+8,character,minor,Creyford Signate,,,creyford-signate
+8,character,minor,Dacanay,Sheriff Dacanay,,dacanay
+8,character,minor,Dai Maybury,Maybury,,dai-maybury
+8,character,minor,Dragunov,,,dragunov
+8,character,minor,Dubhóg Ni Broin,Nana,,dubhog-ni-broin
+8,character,minor,Flint,,,flint
+8,character,minor,Gepard,,,gepard
+8,character,minor,Griff,,,griff
+8,character,minor,Großmeister Ping,Ping,,ping
+8,character,minor,Habergeon,,,habergeon
+8,character,minor,Hauptmann Glass,Glass,,hauptmann-glass
+8,character,minor,Hauptmann Saber,Saber,,hauptmann-saber
+8,character,minor,Hauptmann Tortura,Tortura,,hauptmann-tortura
+8,character,minor,Hayley Skirmish,Hayley,,hayley-skirmish
+8,character,minor,Ieni,,,ieni
+8,character,minor,Ivy,,,ivy
+8,character,minor,Kribu,Großmagierin Kribu,,kribu
+8,character,minor,Laken Cross,,,laken-cross
+8,character,minor,Lamour,,,lamour
+8,character,minor,Leidvoll,,,leidvoll
+8,character,minor,Mandat,Großmagier Mandat,,mandat
+8,character,minor,Mercy Charient,Mercy,,mercy-charient
+8,character,minor,Metric,,,metric
+8,character,minor,Misery,,,misery
+8,character,minor,Mud,,,mud
+8,character,minor,Myosotis Terra,Myosotis,,myosotis-terra
+8,character,minor,Nixion,,,nixion
+8,character,minor,Nora-Jane,,,nora-jane
+8,character,minor,Obloquy,,,obloquy
+8,character,minor,Octa Gregorian Boona,Octa,,octa-gregorian-boona
+8,character,minor,Oskar Nightfall,,,oskar-nightfall
+8,character,minor,Patrick Slattery,Slattery,,patrick-slattery
+8,character,minor,Petrichor,,,petrichor
+8,character,minor,Rad Crockett,,,rad-crockett
+8,character,minor,Samuel,,,samuel
+8,character,minor,Scarecrow Severn,Scarecrow,,scarecrow-severn
+8,character,minor,Serephia,,,serephia
+8,character,minor,Shun,,,shun
+8,character,minor,Skylar,,,skylar
+8,character,minor,Susurrus,,,susurrus
+8,character,minor,Swain,,,swain
+8,character,minor,Tane Aiavao,Tane,,tane-aiavao
+8,character,minor,Tau,,,tau
+8,character,minor,Trebuchet,Großmagier Trebuchet,,trebuchet
+8,character,minor,Vincent Foe,,,vincent-foe
+8,character,minor,Zafira Kerias,Älteste Kerias,,zafira-kerias
+8,character,minor,Zathract,,,zathract
+8,character,minor,Zona,,,zona
+8,character,mentioned,Baritone,,,baritone
+8,character,mentioned,Chinas Großmutter,,,chinas-grossmutter
+8,character,mentioned,Hannah,,,hannah-foley
+8,character,mentioned,Karrik,Großmagier Karrik,,karrik
+8,character,mentioned,Ubuntu,Großmagier Ubuntu,,ubuntu
+8,faction,Organisation,Armee von General Mantis,,,mantis-armee
+8,faction,Regierung,Australisches Sanktuarium,,,australisches-sanktuarium
+8,faction,Kult/Religion,Bräute der Blutigen Tränen,,,braeute-der-blutigen-traenen
+8,faction,Regierung,Französisches Sanktuarium,,,franzoesisches-sanktuarium
+8,faction,Kult/Religion,Hexen vom Kalten Arm,,,hexen-vom-kalten-arm
+8,faction,Kult/Religion,Jungfrauen der Neuen Morgenröte,,,jungfrauen-der-neuen-morgenroete
+8,faction,Gruppe,Monsterjäger,,,monsterjaeger
+8,faction,Volk/Wesenart,Pestlinge,,,pestlinge
+8,faction,Organisation,Sondereinheit X,,,sondereinheit-x
+8,faction,Gruppe,Vincent Foes Nihilisten,,,foes-bande
+8,faction,Volk/Wesenart,Warlocks (Schwarze Hexer),,,warlocks
+8,faction,Volk/Wesenart,Wiedergänger,,,wiedergaenger
+8,faction,Gruppe,Wolfsong,,,wolfsong
+9,character,supporting,Cadaverus Gant,Mr Gant; Gant,,cadaverus-gant
+9,character,supporting,Danny,,,danny
+9,character,supporting,Jeremiah Wallow,Jeremiah,,jeremiah-wallow
+9,character,minor,Axle,Mr Axle,,axle
+9,character,minor,Civet (Paralleldimension),Civet,,civet-parallel
+9,character,minor,Darian Vector,Vector,,darian-vector
+9,character,minor,Davos Rhadaman,Rhadaman; Davos,,davos-rhadaman
+9,character,minor,die Qual (Paralleldimension),Qual,,die-qual-parallel
+9,character,minor,Eddie Sullivan,,,eddie-sullivan
+9,character,minor,Emmett Peregrine (Paralleldimension),Peregrine,,emmett-peregrine-parallel
+9,character,minor,Etta Faulkner,Etta,,etta-faulkner
+9,character,minor,Inquisitor,,,inquisitor
+9,character,minor,Keir Tanner,Wärter Tanner,,keir-tanner
+9,character,minor,Korb,,,korb
+9,character,minor,Krull,,,krull
+9,character,minor,Lewitt,Levitt,,lewitt
+9,character,minor,Maksy,,,maksy
+9,character,minor,Nestor Tarry,Tarry,,nestor-tarry
+9,character,minor,Noonan,,,noonan
+9,character,minor,Star,,,star
+9,character,minor,Tia,,,tia
+9,character,minor,Validator,,,validator
+9,character,minor,Vinette,,,vinette
+9,character,minor,Wächter,,,waechter
+9,character,minor,Xena,,,xena
+9,character,mentioned,Brock,,,brock
+9,character,mentioned,Dafydd Maybury,Dafydd,,dafydd-maybury
+9,character,mentioned,Davit Maybury,Davit,,davit-maybury
+9,character,mentioned,Madam Misty (Paralleldimension),Misty,,madam-misty-parallel
+9,character,mentioned,Midnight Blue,,,midnight-blue
+9,character,mentioned,Mire,,,mire
+9,character,mentioned,Sally,,,sally
+9,faction,Gruppe,Abtrünnige Zauberer,,,abtruennige
+9,faction,Volk/Wesenart,Die Toten von Meryyn ta Uul,,,tote-der-nekropole
+9,faction,Gruppe,Die Verbannten,,,verbannte
+9,faction,Gruppe,Foes Nihilisten-Bande,,,nihilisten
+10,character,main,Lethe,Mr Lethe,,lethe
+10,character,main,Never,,,never
+10,character,main,Omen Darkly,Darkly; der Bruder des Auserwählten,,omen-darkly
+10,character,main,Richard Melior,Dr. Melior; Doktor Melior; Richard; der gute Doktor,,richard-melior
+10,character,main,Temper Fray,Fray; Mr Fray,,temper-fray
+10,character,supporting,Abyssinia,Prinzessin der Nachtländer; die Stimme; die Frau mit dem silbernen Haar; das kalte Herz,,abyssinia
+10,character,supporting,Auger Darkly,der Auserwählte,,auger-darkly
+10,character,supporting,Azzedin Smoke,Smoke; Mr Smoke,,azzedin-smoke
+10,character,supporting,Bennet Troth,Bennet,,bennet-troth
+10,character,supporting,Byron Grace,Paul Matthews (eingetragener Name); Grace,,byron-grace
+10,character,supporting,Darquise (Splitter),Darquise,,kes
+10,character,supporting,Destrier,,,destrier
+10,character,supporting,Jenan Ispolin,Ispolin; Jenan,,jenan-ispolin
+10,character,supporting,Martin Flanery,Martin Maynard Flanery; Mister President; Präsident Flanery,,martin-flanery
+10,character,supporting,Memphis,,,memphis
+10,character,supporting,Militsa Gnosis,Miss Gnosis; Militsa,,militsa-gnosis
+10,character,supporting,Nero,Mr Nero,,nero
+10,character,supporting,Parthenios Lilt,Mr Lilt; Lilt,,parthenios-lilt
+10,character,supporting,Razzia,,,razzia
+10,character,supporting,Savant Vega,Savant; Lethe,,savant-vega
+10,character,supporting,Sebastian Tao,Pestdoktor; Schnabelkopf (Walküre),,sebastian-tao
+10,character,minor,Aloysius Vespers,Großmagier Vespers,,aloysius-vespers
+10,character,minor,Axelia Lukt,Axelia,,axelia-lukt
+10,character,minor,Bradley Anderson,Bradley,,bradley-anderson
+10,character,minor,Bridget,,,bridget
+10,character,minor,Chocolate,,,chocolate
+10,character,minor,Colleen Stint,Colleen,,colleen-stint
+10,character,minor,Collup,Mr Collup,,collup
+10,character,minor,Conrad,,,conrad
+10,character,minor,Damocles Creed,Creed; Erzkanoniker,,damocles-creed
+10,character,minor,Dennis Conlon,Conlon,,dennis-conlon
+10,character,minor,Duenna,,,duenna
+10,character,minor,Filament Sclavi,Filament,,filament-sclavi
+10,character,minor,Gall,,,gall
+10,character,minor,Gleeman Shakespeare,Mr Glee; Glee,,gleeman-shakespeare
+10,character,minor,Isidora Splendor,Izzy,,isidora-splendor
+10,character,minor,Kase,Kase Troth,,kase
+10,character,minor,Kathryn Ether,Miss Ether,,kathryn-ether
+10,character,minor,Killer-Joe,,,killer-joe
+10,character,minor,Lapse,,,lapse
+10,character,minor,Larrup,,,larrup
+10,character,minor,Lillian Agog,Lillian,,lillian-agog
+10,character,minor,Mahala,,,mahala
+10,character,minor,Mann mit den glühenden Augen,,,mann-mit-gluehenden-augen
+10,character,minor,Megan Epithet,Megan,,megan-epithet
+10,character,minor,Miss Wicked,,,miss-wicked
+10,character,minor,Mr Chou,Chou,,mr-chou
+10,character,minor,Mr Peccant,Peccant,,uther-peccant
+10,character,minor,Mr Stymie,,,mr-stymie
+10,character,minor,Odetta,Odetta Troth,,odetta
+10,character,minor,Perpetua Darling,,,perpetua-darling
+10,character,minor,Praetor,Großmagier Praetor,,gavin-praetor
+10,character,minor,Quibbel,Quibble,,quibbel
+10,character,minor,Rose Matthews,Mrs Matthews,,rose-matthews
+10,character,minor,Rubic,Mr Rubin,,rubic
+10,character,minor,Sturmun Drang,Großmagier Drang,,sturmun-drang
+10,character,minor,Tanner Rut,Rut; Tanner,,tanner-rut
+10,character,minor,Tessa Mehrbano,Tessa; Tess,,tessa-mehrbano
+10,character,minor,Valance,,,valance
+10,character,minor,Wilkes,,,bertram-wilkes
+10,character,minor,Yonder,Korporal Yonder,,yonder
+10,character,mentioned,Abyssinias Sohn,,,caisson
+10,character,mentioned,Balerosch,,,balerosch
+10,character,mentioned,Bubba Moon,,,bubba-moon
+10,character,mentioned,Byrons Vater,,,byrons-vater
+10,character,mentioned,Caddock Sirroco,Dad,,caddock-darkly
+10,character,mentioned,Cypher,,,cypher
+10,character,mentioned,Emmeline Darkly,Mom,,emmeline-darkly
+10,character,mentioned,Hoc,Kommandant Hoc,,kommandant-hoc
+10,character,mentioned,Jenans Vater,bulgarischer Großmagier,,jenans-vater
+10,character,mentioned,Magenta,die Hexe,,magenta
+10,character,mentioned,Naila,Großmagierin Naila,,naila
+10,character,mentioned,Nevers Bruder,,,nevers-bruder
+10,character,mentioned,Nevers Mutter,Mom,,nevers-mutter
+10,character,mentioned,Omens Onkel,,,omens-onkel
+10,character,mentioned,Rebus Arcanum,Arcanum,,rebus-arcanum
+10,faction,Regierung,Bulgarisches Sanktuarium,,,bulgarisches-sanktuarium
+10,faction,Organisation,Corrival-Schule,,,corrival-schule
+10,faction,Kult/Religion,Darquise-Verehrer,,,darquise-kult
+10,faction,Gruppe,Erste Welle (Arbeitsgemeinschaft der Arcanumanhänger),,,erste-welle
+10,faction,Organisation,Eternity Institut,,,eternity-institut
+10,faction,Familie,Familie Darkly,,,familie-darkly
+10,faction,Regierung,Flanerys Regierung,,,flanery-regierung
+10,faction,Organisation,Gegensanktuarium,,,gegensanktuarium
+10,faction,Gruppe,Insassen des Coldheart-Gefängnisses,,,coldheart-gefangene
+10,faction,Organisation,Schlichter-Korps,,,schlichter-korps
+10,faction,Organisation,Stadtwache von Roarhaven,,,stadtwache
+11,character,supporting,Crepuscular Vies,Crepuscular,,crepuscular-vies
+11,character,supporting,Junge (jüngeres Ich von Cadaverus Gant),der Junge,,cadaverus-junge
+11,character,supporting,Ornia,,,ornia
+11,character,supporting,Skeiri,,,skeiri
+11,character,minor,Argosy Pelt,Pelt,,argosy-pelt
+11,character,minor,Avatar,,,avatar
+11,character,minor,Axtmann,,,axtmann
+11,character,minor,Charly,,,charly
+11,character,minor,Cormac,,,cormac
+11,character,minor,Demure,,,demure
+11,character,minor,der Pfeifer,,,pfeifer
+11,character,minor,Doktor Quidnunc,Quidnunc,,quidnunc
+11,character,minor,Erix,,,erix
+11,character,minor,Forby,,,forby
+11,character,minor,Gravidus Rab,Gravidus,,gravidus-rab
+11,character,minor,Hypatia,,,hypatia
+11,character,minor,Ispolin,Großmagier Ispolin,,grossmagier-ispolin
+11,character,minor,Jagdherr,,,jagdherr
+11,character,minor,Kellner im Sadistenclub,,,kellner-sadistenclub
+11,character,minor,Kimora,,,kimora
+11,character,minor,Kind-Cadaverus,Klein Cadaverus,,cadaverus-kind
+11,character,minor,Lily,,,lily
+11,character,minor,Mr. Hogan,,,mr-hogan
+11,character,minor,Navada Machete,,,navada-machete
+11,character,minor,October Klein,,,october-klein
+11,character,minor,Palter Grey,Palter,,palter-grey
+11,character,minor,Pyramus,,,pyramus
+11,character,minor,Pádraig,,,padraig
+11,character,minor,Rosemary,,,rosemary
+11,character,minor,Serafinas Gefangener,,,serafinas-top-mann
+11,character,minor,Tantalus,,,tantalus
+11,character,minor,Ulysses,,,ulysses
+11,character,minor,Vater von Cadaverus Gant,der Wilde,,cadaverus-vater
+11,character,minor,Whisper,,,whisper
+11,character,minor,Wirt der Eisernen Bar,,,wirt-eiserne-bar
+11,character,mentioned,der Namenlose,König der Nachtländer,,koenig-der-nachtlaender
+11,character,mentioned,Grendel Caste,,,grendel-caste
+11,character,mentioned,J. J. Pearl,,,jj-pearl
+11,character,mentioned,Miss Donohoe,,,miss-donohoe
+11,character,mentioned,Mr. Chicane,Chicane,,mr-chicane
+11,character,mentioned,Mutter von Abyssinia,,,abyssinias-mutter
+11,character,mentioned,Mutter von Cadaverus Gant,,,cadaverus-mutter
+11,character,mentioned,Ornias Freund,,,ornias-freund
+11,character,mentioned,Satrap Beholden,Satrap,,satrap-beholden
+11,character,mentioned,Serafina,Serafina von den Unverschleierten; Mevolents Frau,,serafina-dey
+11,character,mentioned,Solace,,,solace
+11,character,mentioned,Wilder,,,wilder
+11,faction,Gruppe,Abyssinias Anhänger (Coldheart),,,abyssinias-anhaenger
+11,faction,Kult/Religion,Darquise-Gesellschaft,,,darquise-gesellschaft
+11,faction,Volk/Wesenart,Elfen,,,elfen
+11,faction,Volk/Wesenart,Flüchtlinge aus dem Leibniz-Universum,,,leibniz-fluechtlinge
+11,faction,Regierung,Regierung der Vereinigten Staaten,,,us-regierung
+11,faction,Gruppe,Sadistenclub,,,sadistenclub
+11,faction,Organisation,Serafinas Leute,,,serafinas-leute
+11,faction,Gruppe,Wilde Jagd,,,wilde-jagd
+12,character,supporting,Oberon Guile,Oberon; Robbies Dad,,oberon-guile
+12,character,minor,Adam Brate,,,adam-brate
+12,character,minor,Alison Edgley (zukünftig),Alison,,alison-edgley-zukunft
+12,character,minor,Bejant,,,bejant
+12,character,minor,Bruder Buh,,,bruder-buh
+12,character,minor,Bruder Bär,,,bruder-baer
+12,character,minor,Buok,,,buok
+12,character,minor,Cerise,Administratorin,,cerise
+12,character,minor,Christopher Reign,Reign,,christopher-reign
+12,character,minor,Clerihew Montgomery,Clerihew,,clerihew-montgomery
+12,character,minor,Cruz,,,cruz
+12,character,minor,die Wache,,,die-wache
+12,character,minor,Disdain,,,disdain
+12,character,minor,Dixon,,,dixon
+12,character,minor,Doktor Derleth,Derleth,,derleth
+12,character,minor,Doktor Whorl,Whorl,,doktor-whorl
+12,character,minor,Edgar Dudgeon,Käpt'n Dudgeon,,edgar-dudgeon
+12,character,minor,Ferule,,,ferule
+12,character,minor,Foster,,,foster
+12,character,minor,Hank Mayer,Gefreiter Hank Mayer,,hank-mayer
+12,character,minor,Lush,Wachtmeisterin Lush,,lush
+12,character,minor,Margaret Kennelly,Margaret,,margaret-kennelly
+12,character,minor,Mellifluous Golding,,,mellifluous-golding
+12,character,minor,Nemesis von Greymire,Nemesis,,nemesis-von-greymire
+12,character,minor,Panthea,,,panthea
+12,character,minor,Perkins,Sergeant Perkins,,perkins
+12,character,minor,Perpetua,,,perpetua
+12,character,minor,Ramirez,,,ramirez
+12,character,minor,Rattan,Wachtmeister Rattan,,rattan
+12,character,minor,Rune,,,rune
+12,character,minor,Sabre,,,sabre
+12,character,minor,Sleave,,,sleave
+12,character,minor,Slyboots,,,slyboots
+12,character,minor,Thomas Bolton,Bolton,,thomas-bolton
+12,character,minor,Triston,,,triston
+12,character,minor,Una,Maid der See,,una
+12,character,minor,unbekannte Gestalt mit Speer,,,speerwerfer
+12,character,mentioned,Dan Tucker,Vizepräsident Tucker,,dan-tucker
+12,character,mentioned,Enkelin Abyssinias,,,tochter-caisson-solace
+12,character,mentioned,Robbie,,,robbie
+12,character,mentioned,Serafinas Attentäterin-Schwester,,,serafinas-attentaeterin
+12,faction,Organisation,Blackbrook Services,,,blackbrook
+12,faction,Gruppe,Coldheart-Armee,,,coldheart-armee
+12,faction,Organisation,Greymire-Sanatorium,,,greymire
+12,faction,Kult/Religion,Legion des Verdikts,,,legion-des-verdikts
+12,faction,Gruppe,Mannschaft der King's Fury,,,king-s-fury
+12,faction,Volk/Wesenart,Meerjungfrauen,,,meerjungfrauen
+12,faction,Kult/Religion,Orden des Nichts,,,orden-des-nichts
+12,faction,Organisation,Ratgebergremium der Obersten Magierin,,,ratgebergremium
+12,faction,Organisation,Schlichter,,,schlichter
+12,faction,Gruppe,Schwarzer Sand,,,schwarzer-sand
+12,faction,Volk/Wesenart,Sterbliche der Humdrums,,,humdrums
+12,faction,Volk/Wesenart,Verwandte und Freunde,,,verwandte-und-freunde
+13,character,supporting,Assegai,Sergeant Assegai; Hauptmeisterin Assegai,,assegai
+13,character,supporting,Kierre von den Unverschleierten,Kierre,,kierre
+13,character,supporting,Luke Skywalker,Luke,,luke-skywalker
+13,character,supporting,Reznor Rake,Rake,,reznor-rake
+13,character,supporting,Strosivadian,Stros,,strosivadian
+13,character,minor,Alter Totenbeschwörer,,,alter-totenbeschwoerer
+13,character,minor,Bucolic Kildare,Bucolic,,bucolic-kildare
+13,character,minor,Cark,Mr Cark,,cark
+13,character,minor,Cicerone,Captain,,cicerone
+13,character,minor,Conor,,,conor
+13,character,minor,Darquises Tochter,das Baby,,darquise-kind
+13,character,minor,Der Meister,,,der-meister-satanist
+13,character,minor,Edgley Tempest,Edgley,,edgley-tempest
+13,character,minor,Edwina,,,edwina
+13,character,minor,Faulzahn,,,faulzahn
+13,character,minor,Fragensteller (Vernehmungsoffizier),,,fragensteller
+13,character,minor,Funwin,,,funwin
+13,character,minor,Gerontius,,,gerontius
+13,character,minor,Gratio Erato,Gouverneur Erato,,gratio-erato
+13,character,minor,Grimasse,,,grimasse
+13,character,minor,Hapathy,,,hapathy
+13,character,minor,Hector,,,hector
+13,character,minor,Hunnan,,,hunnan
+13,character,minor,Jason Randal,Jason,,jason-randal
+13,character,minor,Lorien,,,lorien
+13,character,minor,Maverick Reels,Maverick,,maverick-reels
+13,character,minor,Miss Ficus,,,miss-ficus
+13,character,minor,Miss Flourish,,,miss-flourish
+13,character,minor,Morven,,,morven
+13,character,minor,Mr Dactyl,Dactyl,,dactyl
+13,character,minor,Mulct,,,mulct
+13,character,minor,Proinsias,,,proinsias
+13,character,minor,Remus Crux (Paralleldimension),Remus; Crux,,remus-crux-parallel
+13,character,minor,Scorry,,,scorry
+13,character,minor,Solomon Kranz (Paralleldimension),Kranz,,solomon-kranz-parallel
+13,character,minor,Tadd,,,tadd
+13,character,minor,Tancred,,,tancred-bold
+13,character,minor,Todeskumpel,,,todeskumpel
+13,character,minor,Victoria Leigh,Victoria,,victoria-leigh
+13,character,mentioned,Detektiv Somnolent,,,somnolent
+13,character,mentioned,Devon,Mr Devon,,devon
+13,character,mentioned,Serafina (Paralleldimension),,,serafina-dey-parallel
+13,character,mentioned,Skulduggery Pleasant (Paralleldimension),,,skulduggery-pleasant-parallel
+13,faction,Gruppe,Die Unverschleierten,,,unverschleierte
+13,faction,Volk/Wesenart,Draugar,,,draugar
+13,faction,Kult/Religion,Satanisten-Sekte in L.A.,,,hollywood-satanisten
+14,character,main,Cadaver Unruh,Cadaver; zukünftiger Skulduggery; Nicht-Skulduggery,,cadaver-unruh
+14,character,supporting,Coda Quell,Coda; Quell; der Ripper,,coda-quell
+14,character,supporting,Harpyie,die Harpyie; Vogelfrau,,harpyie
+14,character,supporting,Jericho Hargitsi,Jericho,,jericho-hargitsi
+14,character,supporting,Obsidian,Obsidian-Mann,,obsidian
+14,character,supporting,Onosa Tsira,Onosa,,onosa-tsira
+14,character,supporting,Perfidious Withering,Perfidious,,perfidious-withering
+14,character,supporting,Rancid Fines,Rancid,,rancid-fines
+14,character,supporting,Rylent,Detektiv Rylent,,rylent
+14,character,supporting,Savoir Fair,Savoir; Mr Fair,,savoir-fair
+14,character,supporting,Uriah Serrate,Serrate; Herold der Finsternis; Vorbote des Unheils; Abgesandter des Ewigen Todes; König der Toten,,uriah-serrate
+14,character,minor,Acantha,,,acantha
+14,character,minor,Aldo Ruckus,Ruckus; Korporal Aldo Ruckus,,aldo-ruckus
+14,character,minor,Balogun Blue,Adedayo,,balogun-blue
+14,character,minor,Beau,,,beau
+14,character,minor,Braylon,,,braylon
+14,character,minor,China Sorrows (Zukunft),China,,china-sorrows-zukunft
+14,character,minor,Creeds Assistent,Assistent des Obersten Magiers,,creeds-assistent
+14,character,minor,Denton Peccadillo,Peccadillo,,denton-peccadillo
+14,character,minor,Fernando Marvellious,der Große Fernando; Fernando,,fernando-marvellious
+14,character,minor,Ferrente Rhadaman,Rhadaman,,ferrente-rhadaman
+14,character,minor,Gantuan,,,gantuan
+14,character,minor,Gobemouche,Mr Gobemouche,,gobemouche
+14,character,minor,Granton Bicker,Bicker; Mr Bicker,,granton-bicker
+14,character,minor,Gratzia,,,gratzia
+14,character,minor,Gretchen,,,gretchen
+14,character,minor,Großmagier (Zukunft),Großmagier,,grossmagier-zukunft
+14,character,minor,Izzaruh Rinse,Izzaruh; Teddybär (von Walküre),,izzaruh-rinse
+14,character,minor,Kiln,,,kiln
+14,character,minor,Liege,,,liege
+14,character,minor,Locke,Doktor Locke,,doktor-locke
+14,character,minor,Mountain,Wachtmeister Mountain,,wachtmeister-mountain
+14,character,minor,Rangle,,,rangle
+14,character,minor,Reginald Regatta,Professor Regatta; Reggie,,reginald-regatta
+14,character,minor,Remington Venture,Remington,,remington-venture
+14,character,minor,Rooker,Senator Rooker,,senator-rooker
+14,character,minor,Simon Seltsam,Doktor Seltsam; Doktor Simon Seltsam,,simon-seltsam
+14,character,minor,Spider Lee,Spider,,spider-lee
+14,character,minor,Thiago,,,thiago
+14,character,minor,Ula,,,ula
+14,character,minor,Ula (6. Jahrgang),Ula,,ula-sechste
+14,character,minor,Waverly Cardigan,Detektiv Cardigan; Waverly,,waverly-cardigan
+14,character,minor,Winger,,,winger
+14,character,mentioned,Bella Longshanks,Bella,,bella-longshanks
+14,character,mentioned,Guadalupe,,,guadalupe
+14,character,mentioned,Rhast,,,rhast
+14,character,mentioned,Signates Frau,,,signates-frau
+14,character,mentioned,Triton,,,triton
+14,character,mentioned,Trophonius Sooth,,,trophonius-sooth
+14,faction,Organisation,Kathedralenwache,,,kathedralenwache
+14,faction,Gruppe,Kilns Ninjas,,,kilns-ninjas
+14,faction,Gruppe,Reigns Leute,,,reigns-leute
+14,faction,Volk/Wesenart,Shalgoth,,,shalgoth
+14,faction,Volk/Wesenart,Viddu De,,,viddu-de
+14,faction,Gruppe,Widerstand von Roarhaven,,,widerstand-roarhaven
+15,character,supporting,Abrogate Raze,Gog Magog; Gott der Apokalypse; Vater,,abrogate-raze
+15,character,supporting,Cooper Clonston,Tylers Dad,,cooper-clonston
+15,character,supporting,Eraddin Tomb,Gott des Todes,,eraddin-tomb
+15,character,supporting,Flibbertigibbet Bedfellow,Nuncle,,nuncle
+15,character,supporting,Jagett,,,jagett
+15,character,supporting,Khrthauk,,,khrthauk
+15,character,supporting,Professor Nye,Professor; Nye,,professor-nye
+15,character,supporting,Quietus,Quietus von Gaunt; Tyrann von Gaunt,,quietus
+15,character,supporting,Ragner,,,ragner
+15,character,supporting,Tyler,Ty,,tyler-clonston
+15,character,minor,Adroit,Doktor Adroit,,adroit
+15,character,minor,Anamika,,,anamika
+15,character,minor,Apricity Delight,,,apricity-delight
+15,character,minor,Barney,Mansel oder Mantel (Walküres Vermutung),,barney
+15,character,minor,Bayard Muchly,,,bayard-muchly
+15,character,minor,Carver Gallant,,,carver-gallant
+15,character,minor,Confelicity Divine,,,confelicity-divine
+15,character,minor,Cynthia Clonston,Mrs Clonston; Tylers Mom,,cynthia-clonston
+15,character,minor,Dale,Agent Dale,,agent-dale
+15,character,minor,Eliezer,,,eliezer
+15,character,minor,Finn,,,finn
+15,character,minor,Fransic Catawampus,,,fransic-catawampus
+15,character,minor,Frost,Agentin Frost,,agentin-frost
+15,character,minor,Grantham Arrant,Grantham; Mr Arrant,,grantham-arrant
+15,character,minor,Grey,,,grey
+15,character,minor,Lahsse,,,lahsse
+15,character,minor,Limerence,Wachtmeister Limerence,,limerence
+15,character,minor,Malyk,,,malyk
+15,character,minor,maskierter Attentäter,,,maskierter-attentaeter
+15,character,minor,Mendoza,,,mendoza
+15,character,minor,Mikey Coghlan,Michael Coghlan,,mikey-coghlan
+15,character,minor,Mila,,,mila-clonston
+15,character,minor,Noble,Konrektor Noble,,konrektor-noble
+15,character,minor,Palomino Ottman,Ottman,,palomino-ottman
+15,character,minor,Pericles Boon,Rat Pericles Boon; Boon,,pericles-boon
+15,character,minor,Pike,,,pike
+15,character,minor,Rasmus,,,rasmus
+15,character,minor,Raylan,,,raylan
+15,character,minor,Rhgonnaleth,,,rhgonnaleth
+15,character,minor,Ritanical,Direktor,,ritanical
+15,character,minor,Robert Skur,Bob; Skur,,robert-skur
+15,character,minor,Sheckley,General Sheckley,,general-sheckley
+15,character,minor,Tylers Großmutter,Grandma,,tylers-grossmutter
+15,character,minor,Walter Egmont,Walter,,walter-egmont
+15,character,mentioned,Alaric Sake,,,alaric-sake
+15,character,mentioned,Celeste,,,celeste
+15,character,mentioned,Estrilda Gaut,,,estrilda-gaut
+15,character,mentioned,Mason Accrue,Mr Accrue,,mason-accrue
+15,character,mentioned,Quinlan Forte,Mutter (Skulduggery),,quinlan-forte
+15,character,mentioned,Uziah Kudos,Großmagier Kudos,,uziah-kudos
+15,faction,Gruppe,Die Nullen,,,nullen
+15,faction,Familie,Die Zwanzig,,,die-zwanzig
+15,faction,Familie,Familie Clonston,,,familie-clonston
+15,faction,Gruppe,Flanerys Supersoldaten,,,supersoldaten
+15,faction,Organisation,Heerscharen,,,heerscharen
+15,faction,Gruppe,Ottmans Gruppe,,,ottmans-gruppe
+15,faction,Gruppe,Präfekten der Corrival-Schule,,,praefekten
+15,faction,Familie,Skulduggerys Familie,,,familie-pleasant
+15.5,character,main,Rapture,Schwester Rapture,,rapture
+15.5,character,main,Strickent Abhor,Abhor; Bruder Strickent; Herold des Geheimen Gottes,,strickent-abhor
+15.5,character,supporting,Drestan Bizarre,Drestan; Rat Bizarre,,drestan-bizarre
+15.5,character,supporting,Tithonus,,,tithonus
+15.5,character,supporting,Zeal,Schwester Zeal,,zeal
+15.5,character,minor,Adalbert,,,adalbert
+15.5,character,minor,Adeline,,,adeline
+15.5,character,minor,Das Medium,Sensitiver im Lager,,medium-im-lager
+15.5,character,minor,Délicat Verdure,Délicat,,delicat-verdure
+15.5,character,minor,Freiwilliger Soldat,,,freiwilliger-soldat
+15.5,character,minor,Heartchopper,,,heartchopper
+15.5,character,minor,Heinous,,,heinous
+15.5,character,minor,Mevolents Schwertträger,,,mevolents-schwerttraeger
+15.5,character,minor,Mevolents Sprecher,der Sprecher,,mevolents-sprecher
+15.5,character,minor,Rima Stranza,Rima,,rima-stranza
+15.5,character,minor,Snake,,,snake
+15.5,character,minor,Trocious,,,trocious
+15.5,character,minor,Turlough,,,turlough
+15.5,character,mentioned,Anselm,,,anselm
+15.5,character,mentioned,der Geheime Gott,,,arava-kahann
+15.5,character,mentioned,die Göttin der Dunkelheit,,,goettin-der-dunkelheit
+15.5,character,mentioned,Raptures Mann,,,raptures-mann
+15.5,character,mentioned,Robert,,,robert-oxford
+15.5,faction,Kult/Religion,Bekehrte des Geheimen Gottes,,,bekehrte-des-geheimen-gottes
+15.5,faction,Kult/Religion,Die Maskierten Schwestern,,,maskierte-schwestern
+16,character,main,Clutter Gaines,Avant Garde; Detektiv Garde; Avant,,clutter-gaines
+16,character,main,Salter Such,Ersatz; Mr Such; der Mann mit der schwarzen Maske,,salter-such
+16,character,supporting,Aldous Quiddling,Mr Quiddling; Quiddling,,aldous-quiddling
+16,character,supporting,Alter Veers,Alter,,alter-veers
+16,character,supporting,Aphotic Atramentous,Aphotic; der Stalker,,aphotic-atramentous
+16,character,supporting,Bilious Fervor,Reverend Fervor; Fervor; Bilious,,bilious-fervor
+16,character,supporting,Brazen Yarrow,Brazen,,brazen-yarrow
+16,character,supporting,Cadence Clearwater,Detektivin Clearwater; Cadence,,cadence-clearwater
+16,character,supporting,Catherine Dennehy,Catherine; Cathy,,catherine-dennehy
+16,character,supporting,Cyrus Elysian,Doktor Elysian; Elysian,,cyrus-elysian
+16,character,supporting,Eimear Shevlin,Eimear,,eimear-shevlin
+16,character,supporting,Imperator Dominax,Imperator; Mr Dominax,,imperator-dominax
+16,character,supporting,Mia Pizazz,Mia,,mia-pizazz
+16,character,supporting,Sage Highbrow,Doktor Highbrow; Sage,,sage-highbrow
+16,character,supporting,Sean Dowling,Sean,,sean-dowling
+16,character,supporting,Sexy Whitlock,Sexy,,sexy-whitlock
+16,character,supporting,Simone Ruddy,Simone,,simone-ruddy
+16,character,supporting,Tier Galling,Tier; Grübelkönig (Mia),,tier-galling
+16,character,supporting,Vincent Driscoll,Vincent; Mr Driscoll,,vincent-driscoll
+16,character,minor,Alan Coleman,,,alan-coleman
+16,character,minor,Alter Mann aus Hellfire,,,alter-mann-hellfire
+16,character,minor,Amanda,,,amanda
+16,character,minor,Amandas Mutter,,,amandas-mutter
+16,character,minor,Amandas Vater,,,amandas-vater
+16,character,minor,Colleen Griffin,Colleen,,colleen-griffin
+16,character,minor,Cyrus Elysian (Echostein),Elysian; Hologramm,,cyrus-elysian-echo
+16,character,minor,Dermot Cairns,Dermot,,dermot-cairns
+16,character,minor,Gavin Fahey,Gavin,,gavin-fahey
+16,character,minor,Genial Waylay,Genial,,genial-waylay
+16,character,minor,Glorious Gautreaux,Glorious,,glorious-gautreaux
+16,character,minor,Icious Staid,,,icious-staid
+16,character,minor,Kyle,,,kyle
+16,character,minor,Languid Crokebane,,,languid-crokebane
+16,character,minor,Mr Herringbone,,,mr-herringbone
+16,character,minor,Shrills Frau,,,shrills-frau
+16,character,minor,Slam Debacle,Slam,,slam-debacle
+16,character,minor,Teleporterin des Ordens,,,teleporterin-orden
+16,character,minor,Tomoltach Shrill,Shrill,,tomoltach-shrill
+16,character,mentioned,Cogent Badinage,Cogent,,cogent-badinage
+16,character,mentioned,Contumacious Cross,,,contumacious-cross
+16,character,mentioned,Jessica Fahey,Mrs Fahey,,jessica-fahey
+16,character,mentioned,Niamh Cairns,Niamh,,niamh-cairns
+16,character,mentioned,Nuru Yewahi,,,nuru-yewahi
+16,character,mentioned,Reliance Bask,,,reliance-bask
+16,character,mentioned,Rumour Mills,Rumour,,rumour-mills
+16,character,mentioned,Sarah Boyle,Sarah,,sarah-boyle
+16,character,mentioned,Stagger Aimes,,,stagger-aimes
+16,character,mentioned,Tenacity Yates,Tenacity,,tenacity-yates
+16,character,mentioned,Tiers Schwester,,,tiers-schwester
+16,faction,Gruppe,Die Kranz-Nekromanten,,,kranz-nekromanten
+16,faction,Gruppe,Hellfire,,,hellfire
+16,faction,Gruppe,Horror-Club,,,horror-club
+16,faction,Organisation,Isolationisten,,,isolationisten
+16,faction,Kult/Religion,Kirche des heiligen Zwecks,,,kirche-des-heiligen-zwecks
+16,faction,Kult/Religion,Orden der Urväter,,,orden-der-urvaeter
+16,faction,Organisation,Ragners Sicherheitsfirma,,,ragners-sicherheitsfirma
+16,faction,Gruppe,Ritter der Magie,,,ritter-der-magie
+16,faction,Regierung,Schottisches Sanktuarium,,,schottisches-sanktuarium
+16,faction,Gruppe,Team Sexy,,,team-sexy
+17,character,supporting,Aron Jai Decree,Decree; Gesetzsprecher,,aron-jai-decree
+17,character,supporting,Chorus Wild,der Rockstar; Rockstar der Terroristen,,chorus-wild
+17,character,supporting,Constance Graveside,Constance; Bürgermeisterin Graveside,,constance-graveside
+17,character,supporting,David Slott,Slott; Sergeant Slott,,david-slott
+17,character,supporting,Hexenmutter,die Hexenmutter,,hexenmutter
+17,character,supporting,Iota Tricks,Iota; Miss Tricks; Gouverneurin,,iota-tricks
+17,character,supporting,Lazare Siderion,Siderion; Lazare,,lazare-siderion
+17,character,supporting,Leopold Husk,Husk; Leopold,,leopold-husk
+17,character,supporting,Orson Sparse,Sparse; Orson,,orson-sparse
+17,character,supporting,Sable Kranz,Sable; Sable Darkthorn,,sable-kranz
+17,character,supporting,Scintilla,,,scintilla
+17,character,supporting,Tantamount Divine,Gouverneur Divine; Tantamount,,tantamount-divine
+17,character,minor,Arlene Hatch,,,arlene-hatch
+17,character,minor,Bücherwurm,,,buecherwurm
+17,character,minor,Calliope,,,calliope
+17,character,minor,Cardinal Divine,Cardinal,,cardinal-divine
+17,character,minor,Colin,,,colin-edgley
+17,character,minor,Cory Hatch,,,cory-hatch
+17,character,minor,Covin,,,covin
+17,character,minor,Dünner Mann mit Schnurrbart,,,duenner-mann-schnurrbart
+17,character,minor,Eudaemonia Idyll,Officer Idyll,,eudaemonia-idyll
+17,character,minor,Frischling,,,frischling
+17,character,minor,Gossamer,,,gossamer
+17,character,minor,Grantley Dour,Dour; Grantley,,grantley-dour
+17,character,minor,Honest Ramfeezle,Ramfeezle,,honest-ramfeezle
+17,character,minor,Isolationistin (namenlos),,,isolationistin-insadoom
+17,character,minor,Kearny Proper,Mr Proper,,kearny-proper
+17,character,minor,Mann im Leinenanzug,,,mann-im-leinenanzug
+17,character,minor,Mann mit dem Käfig,niemand von Bedeutung,,mann-mit-dem-kaefig
+17,character,minor,Mike,Michael,,mike
+17,character,minor,Männerdutt,,,maennerdutt
+17,character,minor,Obelus,Leitende Beamtin Obelus,,obelus
+17,character,minor,Pero,,,pero
+17,character,minor,Ravenous,,,ravenous
+17,character,minor,Sough,Officer Sough,,officer-sough
+17,character,minor,Spry,,,spry
+17,character,minor,Teleporter-Junge,,,teleporter-junge
+17,character,mentioned,Epiphany,,,epiphany
+17,character,mentioned,Glen,,,glen
+17,character,mentioned,Kind der Urväter,,,kind-der-urvaeter
+17,character,mentioned,Milton Abatjour,Milton Andrieu,,milton-abatjour
+17,character,mentioned,Paul Keyes,,,paul-keyes
+17,character,mentioned,Romeo Gideon,,,romeo-gideon
+17,faction,Organisation,Coldheart-Gefängnis,,,coldheart-gefaengnis
+17,faction,Gruppe,Conductors,,,conductors
+17,faction,Familie,Familie Divine,,,familie-divine
+17,faction,Volk/Wesenart,Insadoom,,,bewohner-insadoom
+17,faction,Kult/Religion,Kirche des Arava Kahann,,,kirche-des-arava-kahann
